@@ -11,10 +11,10 @@ Publishing rules at the bottom.
 **Published** — Eighty skills was too many (2026-10-19)
 Per-channel skill lists and system prompts, and the token saving that came with them.
 
-**Drafted** — An agent that checks the agent (2026-10-26)
+**Published** — An agent that checks the agent (2026-10-26)
 Config audit, three-minute drain, graceful restart, canary turn.
 
-**Drafted** — Git is the message bus (2026-11-04)
+**Published** — Git is the message bus (2026-11-20)
 JSON messages in a repo, filename convention, hash polling, review loop.
 
 **Scheduled** — Context doesn't announce itself (2026-12-02)
