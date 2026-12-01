@@ -17,8 +17,11 @@ Config audit, three-minute drain, graceful restart, canary turn.
 **Drafted** — Git is the message bus (2026-11-04)
 JSON messages in a repo, filename convention, hash polling, review loop.
 
-**Drafted** — Context doesn't announce itself (2026-11-12)
+**Scheduled** — Context doesn't announce itself (2026-12-02)
 Two thresholds, handover format, handing work between channels.
+
+**Drafted** — Failure modes I have caused myself (2026-12-01)
+The audit that convicted an innocent draft, the config that silently stopped doing anything, the quiet check that lied. No hero, three near misses.
 
 ### What the agent actually does all day
 **Premise:** the unglamorous inventory of a running agent, and what it costs.
@@ -30,11 +33,6 @@ Two thresholds, handover format, handing work between channels.
 **Beats:** read-only by default and why; the approval gate in practice; blast radius thinking; testing on a lifecycle machine before the live one; what a rollback actually looks like when an agent did the damage.
 **Needs:** one worked example, ideally the deploy story.
 
-### Failure modes I have caused myself
-**Premise:** post-mortems with no hero.
-**Beats:** restarting during a build; a config that was correct when written; an agent auditing its own output and agreeing with itself; the false positive that cost a day.
-**Needs:** three or four real incidents, dates removed.
-
 ---
 
 ## Track 2: The self-hosted stack
@@ -45,13 +43,11 @@ Two thresholds, handover format, handing work between channels.
 **Premise:** what runs where, and what "one box" really costs.
 **Beats:** the service inventory by job (git, web, data, agents, media); why it stayed on one machine; the failure domain and what happens when it reboots; what would make me split it; the parts I would not self-host again.
 
-### Caddy as the front door
-**Premise:** every service behind one reverse proxy, with TLS that does not need babysitting.
-**Beats:** the config shape (sites, upstreams, headers); automatic certificates; subdomains as the routing unit; why Caddy over nginx here; the gotchas with WebSockets and streaming.
+**Drafted** — Caddy as the front door (2026-12-01)
+Sites as blocks, routing order, a streaming endpoint, and the proxy-target check that solves most 502s. Scoped to the agent's box, not the whole estate.
 
-### Forgejo at the centre
-**Premise:** git hosting that also runs CI, mirrors to GitHub, and stays out of the way.
-**Beats:** repos and the runner; which actions work and which do not (the Pages action that exists only on GitHub, and the two red runs it caused); mirroring to GitHub without publishing twice; why self-hosted git beat the hosted options for this.
+**Drafted** — Forgejo at the centre (2026-12-01)
+Self-hosted git with its own runner, a gitleaks hook, and two forges for one push. What the maintenance actually costs.
 
 ### Backups you have actually restored from
 **Premise:** the difference between a backup and a restore.
