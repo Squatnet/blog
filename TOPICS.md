@@ -116,7 +116,17 @@ Self-hosted git with its own runner, a gitleaks hook, and two forges for one pus
 
 ## Track 5: Games
 
-**Needs scoping in conversation.** Which project, what is shareable, devlog format, whether engine and tooling choices are interesting to anyone outside the project.
+Two scoped, one still open. Format still to settle: devlog voice, screenshots or none, and how much engine-specific detail is worth publishing. Both projects are unfinished, and both posts should say so rather than implying a shipped thing.
+
+### Pulling a real place out of the map (Freeparty / new-fptg)
+**Premise:** end to end, take a real UK location from coordinates to a walkable Terrain3D tile with roads and houses on it.
+**Beats:** `fetch_heightmap.py` for DEM, aerial colour and OSM; `import_terrain3d.gd` slicing a tile into 256 m regions; the shared 32-slot texture library from PolyHaven and ambientCG packs; aerial colormap backup, HSV classification with `auto_paint_terrain.py`, preview before applying, then `apply_autopaint.gd` stamps the control maps; OSM roads and buildings extruded to OBJ and placed; the verification tools and their mode gotchas; what the pipeline cannot fix (occlusion, game feel, hand-editing control maps).
+**Needs:** one worked tile with before/after images, and the documented limits, sourced from `tools/README.md` and the scripts. Project is unfinished; say so.
+
+### A smaller harness than the framework (TokenGoblin)
+**Premise:** not OpenClaw, and that is fine. A simplified, more deterministic harness driven from Discord or Telegram, which is probably what most people actually want.
+**Beats:** why a rebuild instead of configuration; where determinism comes from (fixed tool loop, max turns, per-channel hard caps); creating a channel agent from chat with its own prompt, tools and skills; spend folded from a journal and attributed exactly; delegation with child-cost rollup; Docker sandbox per gateway; the scheduler; what is live-proven versus still missing (persistence, per-channel model routing); the honest state at time of writing.
+**Needs:** decide what is shareable and demoable; a concrete interaction to screenshot; no claim that it is production-ready. It is not finished.
 
 ---
 
