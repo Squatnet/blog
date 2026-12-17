@@ -130,6 +130,24 @@ Two scoped, one still open. Format still to settle: devlog voice, screenshots or
 
 ---
 
+## Track 6: SysScheduler
+
+**Premise for the track:** one Windows box, one RTX 3060, and work that belongs to the night. A local scheduler that queues batch jobs, hands the GPU over cleanly between services, chains job outputs, and lets training fill idle hours.
+
+**Drafted** — Why should the GPU sit idle overnight? (2026-12-21)
+The queue, time windows, and what a batch scheduler is for.
+
+**Drafted** — One GPU, handed over cleanly (2026-12-29)
+Service, task and job; exclusive-GPU batching; VRAM release proof; blocked reasons.
+
+**Drafted** — Chain one job into the next (2027-01-02)
+Variants, `job_output` chaining, and the standard task pack.
+
+**Drafted** — Training that knows when to stop (2027-01-08)
+Fill-if-idle preemption, the pause file, checkpoints, and reaching the box over the tailnet.
+
+---
+
 ## Rules for publishing
 
 - Weekly, irregular: different weekday and different time of day each time.
