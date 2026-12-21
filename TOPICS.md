@@ -20,7 +20,7 @@ JSON messages in a repo, filename convention, hash polling, review loop.
 **Scheduled** — Context doesn't announce itself (2026-12-02)
 Two thresholds, handover format, handing work between channels.
 
-**Drafted** — Failure modes I have caused myself (2026-12-01)
+**Published** — Failure modes I have caused myself (2026-12-22)
 The audit that convicted an innocent draft, the config that silently stopped doing anything, the quiet check that lied. No hero, three near misses.
 
 **Drafted** — The limit shouldn't be a surprise (2027-01-12)
@@ -46,11 +46,16 @@ Warning bands, per-request counters and a handover written without a model call.
 **Premise:** what runs where, and what "one box" really costs.
 **Beats:** the service inventory by job (git, web, data, agents, media); why it stayed on one machine; the failure domain and what happens when it reboots; what would make me split it; the parts I would not self-host again.
 
-**Drafted** — Caddy as the front door (2026-12-01)
+**Published** — Caddy as the front door (2026-12-27)
 Sites as blocks, routing order, a streaming endpoint, and the proxy-target check that solves most 502s. Scoped to the agent's box, not the whole estate.
 
-**Drafted** — Forgejo at the centre (2026-12-01)
+**Published** — Forgejo at the centre (2026-12-24)
 Self-hosted git with its own runner, a gitleaks hook, and two forges for one push. What the maintenance actually costs.
+
+### What worked, what didn't, and what we changed
+**Premise:** a follow-up pass over posts that were true when written, and what time has done to them since.
+**Beats:** claims that have drifted since publishing; the things that still hold; fixes made after the fact; which errors only a later check could catch. Short, honest, not a victory lap.
+**Needs:** fact-check notes from 2026-12-21 and a fresh check at writing.
 
 ### Backups you have actually restored from
 **Premise:** the difference between a backup and a restore.

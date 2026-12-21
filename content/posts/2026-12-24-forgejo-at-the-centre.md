@@ -1,7 +1,7 @@
 ---
 title: "Forgejo at the centre"
-date: 2026-12-01T09:00:00+00:00
-draft: true
+date: 2026-12-24T18:15:00+00:00
+draft: false
 tags: ["forgejo", "git", "selfhosted", "ci"]
 summary: "One git server that runs its own CI, mirrors to GitHub for Pages, and scans every push for secrets. What it costs, and the traps that keep catching me."
 ---

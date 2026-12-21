@@ -1,7 +1,7 @@
 ---
 title: "Caddy as the front door"
-date: 2026-12-01T09:10:00+00:00
-draft: true
+date: 2026-12-27T09:30:00+00:00
+draft: false
 tags: ["caddy", "selfhosted", "tls", "infrastructure"]
 summary: "One config file, sites as blocks, certificates that renew themselves. The routing order traps, a streaming endpoint, and why the proxy target is the first thing to check."
 ---
