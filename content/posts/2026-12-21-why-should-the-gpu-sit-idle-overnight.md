@@ -1,7 +1,7 @@
 ---
 title: "Why should the GPU sit idle overnight?"
 date: 2026-12-21T07:40:00+00:00
-draft: true
+draft: false
 tags: ["sysscheduler", "gpu", "scheduling", "selfhosted"]
 summary: "I have got one Windows box with an RTX 3060 and it spends most nights doing nothing. So I wrote a queue for it."
 ---
