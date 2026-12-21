@@ -43,3 +43,5 @@ None of that is hard, and all of it is mine. That is the trade. I get a git serv
 Would I recommend it? For a small set of repositories and a box you already run, yes. The setup is a service, a runner and one hook. For a team that wants to stop thinking about git infrastructure, no. Pay someone, and spend the attention on the code.
 
 What would make me move off it is not price or features. It would be the day the maintenance stops being interesting and starts being a tax. It has not happened yet. The blog is still a push away, and I still know where every piece of it lives.
+
+*Update, 21 December: this was written when the count was about 130 repositories across four organisations; it's around 156 across nine now. The rest of it (SSH-only pushes, the gitleaks hook, the Forgejo build workflow, the GitHub mirror and the double push) was checked against the box before publishing and still holds.*
