@@ -151,9 +151,51 @@ Fill-if-idle preemption, the pause file, checkpoints, and reaching the box over 
 
 ---
 
+## Track 7: Squatnet Universe
+
+**Premise for the track:** one shared universe kit behind a 3D station game, a 2D trading game and a viewer/editor. Headless data, pure rules and versioned contracts, with no renderer in sight.
+
+### One universe, three games
+**Premise:** why the shared kit exists at all, and where the line between shared and game-specific is.
+**Beats:** AccessDenied2, Xwars and su-viewer consuming the same repo as a submodule; what lives in shared (catalog, recipes, star classes, governance, contracts, assets) and what stays per game; versioned contracts and catalog versions; what the kit deliberately leaves out (scene tree, presentation, renderer).
+**Needs:** current version and counts checked against `universe.json` at publish time.
+
+### A galaxy in plain JSON
+**Premise:** a deterministic seed to star system pipeline, written as data and pure rules.
+**Beats:** the material taxonomy and recipe graph; ship classes, star classes and planet archetypes; `seed -> system` generation; analytic orbital math; the seeded economy profiles; what is authored (6 systems, 30 bodies, 3 races, 14 factions, 3 powers) versus generated.
+**Needs:** one worked seed printed end to end, every number pulled from the repo rather than the README.
+
+### Rules without a renderer
+**Premise:** simulation and governance that can run headless, so three front ends do not each invent their own answer.
+**Beats:** race x government x faction x power x composition governance; deterministic history passes; the headless BGS runner and persistence; JSON Schema contracts with examples; why pure GDScript functions import cleanly into Godot games and CI.
+**Needs:** one test or runner invocation showing a deterministic result, plus the real module list.
+
+---
+
+## Track 8: Impeccable.Godot
+
+**Premise for the track:** an agent skill and Godot plugin that generates distinct UI directions from a brief instead of stamping one house look on every project. The project owns what it gets, and the plugin owns the floor.
+
+### Because "it runs" is not the same as "it's good"
+**Premise:** generated UI tends to converge on one look; asking the agent for a brief-fitting direction breaks that.
+**Beats:** Explore mode sampling palette, surface, geometry, density, typography and effects from a brief; the named signature; direction history so runs do not repeat; the developer picks; tokens, themes, textures and previews written into the project, not a library.
+**Needs:** two or three real generated directions as screenshots, with the brief that produced them.
+
+### Floors and guidance
+**Premise:** what must fail a lint and what is only advice, and why conflating them makes the tool useless.
+**Beats:** the hard floor (unlabelled buttons, focus disabled or missing, clipped labels, controls off-screen at real sizes); guidance that can be ignored (spacing grid, nested panels, nine-patch margins, motion loops); renderer-agnostic effects with fallbacks; no waiver shame.
+**Needs:** real lint output showing exit codes 0 and 2 on genuine examples.
+
+### A skill that builds styles, not a theme library
+**Premise:** how a small generator turns a brief into a project-owned design direction.
+**Beats:** tokens -> theme -> procedural nine-patch textures -> shader effects -> preview scene; palette sampled from real art (`palette_from_art`) instead of invented hues; `style-scope` letting one screen use another direction; `audit_assets` flagging JPEG UI art, upscaled blur and contrast traps; the 28 playbooks and what the plugin ships versus what the project owns.
+**Needs:** one complete direction walked through from command to committed files; state the Godot version tested.
+
+---
+
 ## Rules for publishing
 
-- Weekly, irregular: different weekday and different time of day each time.
+- More than one a week is fine when drafts are ready; don't hold them for a weekly slot. Vary the weekday and time of day.
 - Drafts get read by Matt before anything is published.
 - Client work stays abstract. No names, no internal docs, no message bodies.
 - No em dashes, no "it's not X, it's Y", no listicle rhythm.

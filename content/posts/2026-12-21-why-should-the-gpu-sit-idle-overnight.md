@@ -8,7 +8,7 @@ summary: "I have got one Windows box with an RTX 3060 and it spends most nights 
 
 I've got a Windows box in the house with an RTX 3060 in it. 12GB of VRAM, Docker Desktop, Ollama for text, an image server for pictures, and the usual pile of scripts that each do one useful thing. During the day it earns its keep. At two in the morning it's sat there with the fans off doing nothing.
 
-That bugged me for longer than it should have. Why is the GPU sat idle all night? And why am I making it do heavy batch work at 10am on a Tuesday while I'm trying to actually use the machine? Generating images, running prompts through a local model, converting media, the odd training run — none of that needs doing right now. It needs doing by morning. Doing it at midday is just spending the expensive hours on it.
+That bugged me for longer than it should have. Why is the GPU sat idle all night? And why am I making it do heavy batch work at 10am on a Tuesday while I'm trying to actually use the machine? Generating images, running prompts through a local model, converting media, the odd training run: none of that needs doing right now. It needs doing by morning. Doing it at midday is just spending the expensive hours on it.
 
 ## Batch work and interactive work don't want the same thing
 
@@ -30,7 +30,7 @@ It's a small local web app for that one box. It supervises the long-running serv
 
 Plain stack on purpose. FastAPI and SQLite behind it, one scheduler loop ticking every two seconds, SvelteKit in front. The backend serves the built frontend so the Windows box only needs Python and Docker, no Node at runtime. Same code runs on my Linux dev box, with a different supervisor underneath. On Windows it runs under my user at logon, because as a service it'd lose the GPU and Docker Desktop, which is what the jobs need.
 
-It came together fast. Scaffold went in on 9 December, production runbook the day after. 235 tests on the Linux dev box, all passing when I wrote this, covering the scheduler, window parser, parameter validation and so on. The Windows-only bits — VRAM actually going back to baseline after a kill, the machine staying awake while a job runs — I still check by hand on the real box. Tests on a box with no GPU can't prove those, and pretending they do is a lie waiting to bite.
+It came together fast. Scaffold went in on 9 December, production runbook the day after. 235 tests on the Linux dev box, all passing when I wrote this, covering the scheduler, window parser, parameter validation and so on. The Windows-only bits (VRAM actually going back to baseline after a kill, the machine staying awake while a job runs) I still check by hand on the real box. Tests on a box with no GPU can't prove those, and pretending they do is a lie waiting to bite.
 
 ## A queue doesn't fix the hard bit
 
