@@ -1,6 +1,6 @@
 ---
 title: "Failure modes I have caused myself"
-date: 2026-12-22T07:40:00+00:00
+date: 2026-12-22T11:20:00+00:00
 draft: false
 tags: ["agents", "operations", "failures"]
 summary: "A restart that called a running turn quiet, an auditor that called the window fiction, and a config line that stopped pointing at anything."

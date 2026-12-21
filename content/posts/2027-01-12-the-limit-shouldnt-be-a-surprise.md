@@ -1,6 +1,6 @@
 ---
 title: "The limit shouldn't be a surprise"
-date: 2027-01-12T07:40:00+00:00
+date: 2027-01-12T14:10:00+00:00
 draft: true
 tags: ["agents", "harness", "context", "operations"]
 summary: "The harness warns at bands, keeps the counters in front of the model, and writes a handover when a limit stops it. No wall should be a surprise."
