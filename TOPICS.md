@@ -23,6 +23,9 @@ Two thresholds, handover format, handing work between channels.
 **Drafted** — Failure modes I have caused myself (2026-12-01)
 The audit that convicted an innocent draft, the config that silently stopped doing anything, the quiet check that lied. No hero, three near misses.
 
+**Drafted** — The limit shouldn't be a surprise (2027-01-12)
+Warning bands, per-request counters and a handover written without a model call.
+
 ### What the agent actually does all day
 **Premise:** the unglamorous inventory of a running agent, and what it costs.
 **Beats:** the cron jobs and which ones are free; where the tokens actually go; a normal day's spend; the work that happens without being asked; the things it is not allowed to do.
